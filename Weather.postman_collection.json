@@ -1,0 +1,106 @@
+{
+	"info": {
+		"_postman_id": "5bfd3b46-0c90-43ec-b1a5-aac1a39c7ea1",
+		"name": "Weather",
+		"schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+		"_exporter_id": "46009038",
+		"_collection_link": "https://mahesh-592163.postman.co/workspace/Mahesh's-Workspace~f458ee0a-37aa-41e2-801e-dd297ec4382e/collection/46009038-5bfd3b46-0c90-43ec-b1a5-aac1a39c7ea1?action=share&source=collection_link&creator=46009038"
+	},
+	"item": [
+		{
+			"name": "create_weather-data",
+			"request": {
+				"method": "POST",
+				"header": [],
+				"body": {
+					"mode": "raw",
+					"raw": "{\r\n    \"city\": \"Bangalore\",\r\n    \"forecast\": \"13c\"\r\n}",
+					"options": {
+						"raw": {
+							"language": "json"
+						}
+					}
+				},
+				"url": {
+					"raw": "http://localhost:8080/weather",
+					"protocol": "http",
+					"host": [
+						"localhost"
+					],
+					"port": "8080",
+					"path": [
+						"weather"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "update-weather-data",
+			"request": {
+				"method": "PUT",
+				"header": [],
+				"body": {
+					"mode": "raw",
+					"raw": "{\r\n    \"city\": \"Bangalore\",\r\n    \"forecast\": \"13c\"\r\n}",
+					"options": {
+						"raw": {
+							"language": "json"
+						}
+					}
+				},
+				"url": {
+					"raw": "http://localhost:8080/weather/Bangalore?weatherUpdate=22",
+					"protocol": "http",
+					"host": [
+						"localhost"
+					],
+					"port": "8080",
+					"path": [
+						"weather",
+						"Bangalore"
+					],
+					"query": [
+						{
+							"key": "weatherUpdate",
+							"value": "22"
+						}
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "Get-weather-data",
+			"protocolProfileBehavior": {
+				"disableBodyPruning": true
+			},
+			"request": {
+				"method": "GET",
+				"header": [],
+				"body": {
+					"mode": "raw",
+					"raw": "{\r\n    \"city\": \"Bangalore\",\r\n    \"forecast\": \"13c\"\r\n}"
+				},
+				"url": {
+					"raw": "http://localhost:8080/weather?city=Bangalore",
+					"protocol": "http",
+					"host": [
+						"localhost"
+					],
+					"port": "8080",
+					"path": [
+						"weather"
+					],
+					"query": [
+						{
+							"key": "city",
+							"value": "Bangalore"
+						}
+					]
+				}
+			},
+			"response": []
+		}
+	]
+}
