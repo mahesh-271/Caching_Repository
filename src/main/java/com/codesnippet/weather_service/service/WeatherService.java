@@ -33,7 +33,7 @@ public class WeatherService {
         log.info ( "Current thread is for getWeatherByCity : " + Thread.currentThread ().getName () );
 
         dummyClass.getData ();
-        return weather.map(Weather::getForecast)
+        return weather.map(data -> data.getForecast ())
                 .orElse("Weather data not available");
     }
     @Async
